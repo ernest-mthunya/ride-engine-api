@@ -1,5 +1,10 @@
-﻿var builder = WebApplication.CreateBuilder(args);
+﻿using ride_engine_application;
 
+var builder = WebApplication.CreateBuilder(args);
+
+
+
+builder.Services.AddApplicationServices();
 // Add services for Minimal API + Swagger
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();

@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="../ride-engine-application/ride-engine-application.csproj" Id="ed0cd65c-a6f9-4caa-86bd-15b29bf858da" />
+  <Project Path="../ride-engine-domain/ride-engine-domain.csproj" Id="49d8f180-4505-44ba-a54f-30efae565041" />
+  <Project Path="../ride-engine-infrastructure/ride-engine-infrastructure.csproj" Id="31973e44-9af2-4451-8567-545abe774b3f" />
   <Project Path="ride-engine-api.csproj" />
 </Solution>
