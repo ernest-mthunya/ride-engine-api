@@ -1,6 +1,1 @@
-<Solution>
-  <Project Path="../ride-engine-application/ride-engine-application.csproj" />
-  <Project Path="../ride-engine-domain/ride-engine-domain.csproj" />
-  <Project Path="../ride-engine-infrastructure/ride-engine-infrastructure.csproj" />
-  <Project Path="ride-engine-api.csproj" />
-</Solution>
+<Solution />
